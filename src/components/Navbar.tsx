@@ -31,7 +31,7 @@ export default function Navbar() {
                 opacity: isVisible ? 1 : 0
             }}
             transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-            className="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 md:px-10 py-6"
+            className="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-4 sm:px-6 md:px-10 py-6"
         >
             <Link href="/" className="z-50 mix-blend-difference text-swiss-black">
                 <span className="text-xl font-black tracking-tighter uppercase">
@@ -57,7 +57,7 @@ export default function Navbar() {
                     </Link>
                 ))}
 
-                <button className="md:hidden flex flex-col gap-1.5 z-50 mix-blend-difference text-swiss-black">
+                <button className="md:hidden flex flex-col gap-1.5 z-50 mix-blend-difference text-swiss-black min-w-[44px] min-h-[44px] items-center justify-center">
                     <div className="w-6 h-[2px] bg-current" />
                     <div className="w-6 h-[2px] bg-current" />
                 </button>
