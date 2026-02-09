@@ -23,8 +23,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body className={clsx(inter.variable, "antialiased selection:bg-swiss-red selection:text-white")}>
+    <html lang="en" suppressHydrationWarning>
+      <body className={clsx(inter.variable, "antialiased selection:bg-swiss-red selection:text-white")} suppressHydrationWarning>
         <SmoothScroll>
           <Navbar />
           {children}
