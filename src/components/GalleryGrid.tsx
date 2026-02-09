@@ -18,12 +18,12 @@ export default function GalleryGrid() {
                 {items.map((item, i) => (
                     <motion.div
                         key={item.id}
-                        initial={{ opacity: 0, y: 20 }}
+                        initial={{ opacity: 0, y: 50 }}
                         whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true }}
-                        transition={{ delay: i * 0.1, duration: 0.5 }}
-                        whileHover={{ scale: 0.98 }}
-                        className={`relative p-8 flex flex-col justify-between ${item.color} ${item.span} group overflow-hidden`}
+                        viewport={{ once: true, margin: "-10%" }}
+                        transition={{ delay: i * 0.1, duration: 0.8, ease: "easeOut" }}
+                        whileHover={{ scale: 0.95, rotate: Math.random() * 2 - 1 }}
+                        className={`relative p-8 flex flex-col justify-between ${item.color} ${item.span} group overflow-hidden cursor-pointer`}
                     >
                         <h3 className={`text-4xl font-bold tracking-tighter uppercase ${item.text || "text-swiss-cream"} z-10`}>
                             {item.title}
