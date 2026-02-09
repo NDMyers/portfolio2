@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-swiss-red: #E63946;
+  --color-swiss-blue: #1D3557;
+  --color-swiss-cream: #F1FAEE;
+  --color-swiss-black: #111111;
+}
+
+:root {
+  --background: var(--color-swiss-cream);
+  --foreground: var(--color-swiss-black);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), sans-serif;
+  overflow-x: hidden;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

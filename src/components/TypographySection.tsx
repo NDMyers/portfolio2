@@ -1,0 +1,42 @@
+"use client";
+
+import { motion, useScroll, useTransform } from "framer-motion";
+import { useRef } from "react";
+
+export default function TypographySection() {
+    const containerRef = useRef<HTMLDivElement>(null);
+    const { scrollYProgress } = useScroll({
+        target: containerRef,
+        offset: ["start end", "end start"],
+    });
+
+    const x1 = useTransform(scrollYProgress, [0, 1], ["0%", "-30%"]);
+    const x2 = useTransform(scrollYProgress, [0, 1], ["-20%", "10%"]);
+
+    return (
+        <section ref={containerRef} className="py-32 overflow-hidden bg-swiss-black text-swiss-cream">
+            <div className="flex flex-col gap-8">
+                <motion.div style={{ x: x1 }} className="whitespace-nowrap">
+                    <h2 className="text-[15vw] font-black leading-none uppercase tracking-tighter opacity-80">
+                        International Typographic Style
+                    </h2>
+                </motion.div>
+
+                <div className="w-full h-[1px] bg-swiss-cream/30" />
+
+                <motion.div style={{ x: x2 }} className="whitespace-nowrap">
+                    <h2 className="text-[15vw] font-black leading-none uppercase tracking-tighter text-transparent stroke-2 stroke-cream opacity-80" style={{ WebkitTextStroke: "2px #F1FAEE" }}>
+                        Form Follows Function
+                    </h2>
+                </motion.div>
+            </div>
+
+            <div className="max-w-4xl mx-auto mt-24 px-6 text-center">
+                <p className="text-xl md:text-3xl font-medium leading-relaxed">
+                    Objective photography, sans-serif typography, and mathematical grids.
+                    The essence of the Swiss Style lies in its <span className="text-swiss-red">clarity</span>, <span className="text-swiss-blue">legibility</span>, and <span className="text-swiss-cream border-b border-white">objectivity</span>.
+                </p>
+            </div>
+        </section>
+    );
+}
