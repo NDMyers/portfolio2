@@ -3,12 +3,13 @@ import GalleryGrid from "@/components/GalleryGrid";
 import TypographySection from "@/components/TypographySection";
 import TopographyBackground from "@/components/TopographyBackground";
 import SpotifyEmbed from "@/components/SpotifyEmbed";
+import ContactTopography from "@/components/ContactTopography";
 
 export default function Home() {
     return (
         <main className="min-h-screen">
             <Hero />
-            <div id="work" className="bg-swiss-cream pb-16 md:pb-20 relative overflow-hidden">
+            <div id="work" data-scroll-section className="bg-swiss-cream pb-16 md:pb-20 relative overflow-hidden">
                 <TopographyBackground />
                 <div className="container mx-auto px-4 sm:px-6 md:px-8 pt-10 pb-16 md:pb-20 relative z-10">
                     <h2 className="relative text-xl font-bold uppercase tracking-widest mb-12 border-b border-black pb-4 flex justify-between items-end">
@@ -20,12 +21,19 @@ export default function Home() {
                     <GalleryGrid />
                 </div>
             </div>
-            <TypographySection />
 
-            <footer id="contact" className="bg-swiss-black text-swiss-cream py-12 md:py-16 px-4 text-center">
-                <SpotifyEmbed />
-                <p className="text-sm uppercase tracking-widest opacity-60">© 2024 Graphic Realism Project</p>
-            </footer>
+            {/* Unified Dark Sections Container with Shared Topography */}
+            <div className="relative bg-swiss-black overflow-hidden">
+                <ContactTopography />
+                <TypographySection />
+
+                <footer id="contact" data-scroll-section className="relative text-swiss-cream py-12 md:py-16 px-4 text-center">
+                    <div className="relative z-10">
+                        <SpotifyEmbed />
+                        <p className="text-sm uppercase tracking-widest opacity-60">© 2024 Graphic Realism Project</p>
+                    </div>
+                </footer>
+            </div>
         </main>
     );
 }

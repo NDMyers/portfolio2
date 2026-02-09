@@ -9,7 +9,7 @@ export default function Hero() {
     const y2 = useTransform(scrollY, [0, 500], [0, -150]);
 
     return (
-        <section id="home" className="relative min-h-screen w-full overflow-hidden flex flex-col justify-center items-center pt-20 px-4 bg-swiss-cream">
+        <section id="home" data-scroll-section className="relative min-h-screen w-full overflow-hidden flex flex-col justify-center items-center pt-20 px-4 bg-swiss-cream">
             {/* Grain Texture Overlay */}
             <div className="absolute inset-0 bg-grain opacity-40 pointer-events-none z-10 mix-blend-multiply" />
 

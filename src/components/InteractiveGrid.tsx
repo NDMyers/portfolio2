@@ -56,7 +56,7 @@ export default function InteractiveGrid() {
                         y1={line.y1}
                         x2={line.x}
                         y2={line.y2}
-                        stroke="rgba(17, 17, 17, 0.05)"
+                        stroke="rgba(17, 17, 17, 0.08)"
                         strokeWidth={0.5}
                     />
                 ))}
@@ -69,7 +69,7 @@ export default function InteractiveGrid() {
                         y1={line.y}
                         x2={line.x2}
                         y2={line.y}
-                        stroke="rgba(17, 17, 17, 0.05)"
+                        stroke="rgba(17, 17, 17, 0.08)"
                         strokeWidth={0.5}
                     />
                 ))}
