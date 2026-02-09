@@ -5,7 +5,7 @@ import InteractiveGrid from "./InteractiveGrid";
 
 export default function Hero() {
     const { scrollY } = useScroll();
-    const y1 = useTransform(scrollY, [0, 500], [0, 200]);
+    const y1 = useTransform(scrollY, [0, 500], [0, -200]);
     const y2 = useTransform(scrollY, [0, 500], [0, -150]);
 
     return (
@@ -17,16 +17,16 @@ export default function Hero() {
             <InteractiveGrid />
 
             {/* Main Typography */}
-            <div className="z-20 flex flex-col items-center justify-center mix-blend-difference text-swiss-black pointer-events-none -mt-12 md:-mt-24">
+            <div className="z-20 flex flex-col items-center justify-center mix-blend-difference text-swiss-cream pointer-events-none -mt-12 md:-mt-24">
                 <motion.div style={{ y: y1 }} className="relative">
                     <motion.h1
                         initial={{ y: 100, opacity: 0 }}
                         animate={{ y: 0, opacity: 1 }}
                         transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-                        className="leading-[0.85] font-black tracking-tighter uppercase text-center"
+                        className="leading-[0.85] font-black tracking-tighter text-center"
                         style={{ fontSize: 'clamp(3rem, 12vw, 12vw)' }}
                     >
-                        Graphic
+                        nick'm
                     </motion.h1>
                 </motion.div>
 
@@ -35,10 +35,10 @@ export default function Hero() {
                         initial={{ y: 100, opacity: 0 }}
                         animate={{ y: 0, opacity: 1 }}
                         transition={{ duration: 0.8, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
-                        className="leading-[0.85] font-black tracking-tighter uppercase text-center text-swiss-red"
-                        style={{ fontSize: 'clamp(3rem, 12vw, 12vw)' }}
+                        className="leading-[0.85] pt-6 font-black tracking-tighter text-center text-swiss-red"
+                        style={{ fontSize: 'clamp(2rem, 5vw, 5vw)' }}
                     >
-                        Realism
+                        a software engineer
                     </motion.h1>
                 </motion.div>
             </div>

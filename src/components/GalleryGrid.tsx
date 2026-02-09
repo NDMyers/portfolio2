@@ -13,7 +13,7 @@ const items = [
 
 export default function GalleryGrid() {
     return (
-        <section className="py-20 px-4 md:px-10 max-w-7xl mx-auto">
+        <section className="pt-0 pb-20 px-4 md:px-10 max-w-7xl mx-auto">
             <div className="grid grid-cols-1 md:grid-cols-4 gap-3 sm:gap-4 auto-rows-[200px]">
                 {items.map((item, i) => (
                     <motion.div

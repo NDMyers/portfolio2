@@ -28,7 +28,7 @@ export default function TopographyBackground() {
     ];
 
     return (
-        <div className="absolute inset-0 overflow-hidden pointer-events-none opacity-20">
+        <div className="absolute inset-0 overflow-hidden pointer-events-none opacity-30">
             {/* Added Shapes from Hero Section */}
             <motion.div
                 style={{ y, rotate }}
