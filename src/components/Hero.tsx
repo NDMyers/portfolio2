@@ -10,7 +10,7 @@ export default function Hero() {
     const scale = useTransform(scrollY, [0, 500], [1, 1.2]);
 
     return (
-        <section className="relative min-h-screen w-full overflow-hidden flex flex-col justify-center items-center pt-20">
+        <section id="home" className="relative min-h-screen w-full overflow-hidden flex flex-col justify-center items-center pt-20">
             {/* Background Grid Pattern */}
             <div className="absolute inset-0 grid grid-cols-6 grid-rows-6 opacity-10 pointer-events-none">
                 {Array.from({ length: 36 }).map((_, i) => (
