@@ -11,7 +11,7 @@ import { useLenis } from "@/components/SmoothScroll";
  */
 export default function Navbar() {
     const { scrollY } = useScroll();
-    const lenis = useLenis();
+    const { lenis, scrollTo } = useLenis();
     const [isVisible, setIsVisible] = useState(true);
     const [isMenuOpen, setIsMenuOpen] = useState(false);
 
@@ -98,7 +98,7 @@ export default function Navbar() {
                     onClick={(e) => {
                         e.preventDefault();
                         setIsMenuOpen(false);
-                        lenis?.scrollTo("#home");
+                        scrollTo("#home");
                     }}
                     className="z-101 mix-blend-difference text-swiss-black"
                 >
@@ -114,7 +114,7 @@ export default function Navbar() {
                             href={link.href}
                             onClick={(e) => {
                                 e.preventDefault();
-                                lenis?.scrollTo(link.href);
+                                scrollTo(link.href);
                             }}
                             className="group relative hidden md:block"
                         >
@@ -180,7 +180,7 @@ export default function Navbar() {
                                                 onClick={(e) => {
                                                     e.preventDefault();
                                                     setIsMenuOpen(false);
-                                                    lenis?.scrollTo(link.href);
+                                                    scrollTo(link.href);
                                                 }}
                                                 className="flex items-baseline justify-between group py-4"
                                             >

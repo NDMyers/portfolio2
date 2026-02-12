@@ -1,14 +1,36 @@
 "use client";
 
-import { useEffect, useState, createContext, useContext } from "react";
+import { useEffect, useState, createContext, useContext, useRef } from "react";
 import Lenis from "lenis";
 
-const LenisContext = createContext<Lenis | null>(null);
+interface LenisContextType {
+    lenis: Lenis | null;
+    scrollTo: (target: string | number | HTMLElement, options?: any) => void;
+}
+
+const LenisContext = createContext<LenisContextType>({
+    lenis: null,
+    scrollTo: () => { },
+});
 
 export const useLenis = () => useContext(LenisContext);
 
 export default function SmoothScroll({ children }: { children: React.ReactNode }) {
     const [lenis, setLenis] = useState<Lenis | null>(null);
+    const isProgrammaticScroll = useRef(false);
+
+    const scrollTo = (target: string | number | HTMLElement, options?: any) => {
+        if (!lenis) return;
+
+        isProgrammaticScroll.current = true;
+        lenis.scrollTo(target, {
+            ...options,
+            onComplete: (lenis: any) => {
+                isProgrammaticScroll.current = false;
+                if (options?.onComplete) options.onComplete(lenis);
+            },
+        });
+    };
 
     useEffect(() => {
         const lenisInstance = new Lenis({
@@ -95,7 +117,7 @@ export default function SmoothScroll({ children }: { children: React.ReactNode }
             lastScroll = scroll;
 
             if (sectionStarts.length < 2) return;
-            if (isSnapping) return;
+            if (isSnapping || isProgrammaticScroll.current) return;
 
             if (direction < 0) {
                 lenisInstance.options.wheelMultiplier = upwardWheelMultiplier;
@@ -149,5 +171,5 @@ export default function SmoothScroll({ children }: { children: React.ReactNode }
         };
     }, []);
 
-    return <LenisContext.Provider value={lenis}>{children}</LenisContext.Provider>;
+    return <LenisContext.Provider value={{ lenis, scrollTo }}>{children}</LenisContext.Provider>;
 }

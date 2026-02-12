@@ -26,7 +26,7 @@ export default function Hero() {
                         className="leading-[0.85] font-black tracking-tighter text-center"
                         style={{ fontSize: 'clamp(3rem, 12vw, 12vw)' }}
                     >
-                        nick'm
+                        nick&apos;m
                     </motion.h1>
                 </motion.div>
 

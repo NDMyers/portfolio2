@@ -13,13 +13,16 @@
   --foreground: var(--color-swiss-black);
 }
 
-html {}
+html {
+  overscroll-behavior-y: none;
+}
 
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-inter), sans-serif;
   overflow-x: hidden;
+  overscroll-behavior-y: none;
 }
 
 /* GRAIN TEXTURE - Using a subtle noise SVG data URI */

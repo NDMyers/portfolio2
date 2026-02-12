@@ -240,14 +240,14 @@ export default function SpotifyEmbed({
         {/* Label + visualizer */}
         <div className="mb-3 flex items-center justify-between gap-3">
           <div className="flex min-w-0 items-center gap-3">
-            <div className={`h-2 w-2 rounded-full ${isPlaying ? "animate-pulse bg-swiss-red" : "bg-swiss-cream/40"}`} />
+            <div className={`ml-2 h-2 w-2 rounded-full ${isPlaying ? "animate-pulse bg-swiss-red" : "bg-swiss-cream/40"}`} />
             <span className="text-xs font-medium uppercase tracking-[0.3em] text-swiss-cream/60">Now Playing</span>
           </div>
           <WaveformVisualizer bars={bars} isPlaying={isPlaying} />
         </div>
 
         {/* Spotify Embed */}
-        <div className="spotify-embed-shell relative overflow-hidden rounded-xl border border-swiss-cream/10 bg-swiss-black/50 backdrop-blur-sm">
+        <div className="p-2 spotify-embed-shell relative overflow-hidden rounded-xl bg-swiss-black/50 backdrop-blur-sm">
           {useFallbackEmbed ? (
             <iframe
               data-testid="spotify-embed"

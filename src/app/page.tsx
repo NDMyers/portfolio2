@@ -30,7 +30,7 @@ export default function Home() {
                 <footer id="contact" data-scroll-section className="relative text-swiss-cream py-12 md:py-16 px-4 text-center">
                     <div className="relative z-10">
                         <SpotifyEmbed />
-                        <p className="text-sm uppercase tracking-widest opacity-60">© 2024 Graphic Realism Project</p>
+                        <p className="text-sm uppercase tracking-widest opacity-60">© 2026 Designed and developed by Nick Myers</p>
                     </div>
                 </footer>
             </div>
