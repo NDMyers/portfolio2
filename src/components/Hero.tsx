@@ -2,6 +2,7 @@
 
 import { motion, useScroll, useTransform } from "framer-motion";
 import InteractiveGrid from "./InteractiveGrid";
+import TypewriterText from "./TypewriterText";
 
 export default function Hero() {
     const { scrollY } = useScroll();
@@ -31,15 +32,15 @@ export default function Hero() {
                 </motion.div>
 
                 <motion.div style={{ y: y2 }} className="relative z-20" suppressHydrationWarning>
-                    <motion.h1
+                    <motion.div
                         initial={{ y: 100, opacity: 0 }}
                         animate={{ y: 0, opacity: 1 }}
                         transition={{ duration: 0.8, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
                         className="leading-[0.85] pt-6 font-black tracking-tighter text-center text-swiss-red"
                         style={{ fontSize: 'clamp(2rem, 5vw, 5vw)' }}
                     >
-                        a software engineer
-                    </motion.h1>
+                        <TypewriterText />
+                    </motion.div>
                 </motion.div>
             </div>
 
@@ -51,7 +52,7 @@ export default function Hero() {
                 className="absolute bottom-6 md:bottom-8 flex flex-col items-center gap-2 z-30"
             >
                 <span className="text-xs font-bold tracking-widest uppercase text-swiss-black">Scroll</span>
-                <div className="w-[1px] h-12 bg-swiss-black" />
+                <div className="w-px h-12 bg-swiss-black" />
             </motion.div>
         </section>
     );
