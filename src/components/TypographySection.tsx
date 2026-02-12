@@ -31,69 +31,79 @@ export default function TypographySection() {
                 </motion.div>
             </div>
 
-            <div className="relative z-10 max-w-7xl mx-auto mt-24 md:mt-32 px-4 sm:px-6 grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-12">
+            <div className="relative z-10 max-w-7xl mx-auto mt-24 md:mt-32 px-4 sm:px-6 flex flex-col md:flex-row items-center justify-center gap-12 md:gap-8">
                 <a
                     href="mailto:ndm81001@gmail.com"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="group relative flex flex-col items-center text-center md:items-start md:text-left pt-6 border-t border-swiss-cream/20 hover:border-swiss-cream transition-all duration-500 scale-90 sm:scale-100 md:scale-100 w-fit mx-auto md:w-full md:mx-0"
+                    className="group relative flex flex-col items-center text-center transition-all duration-500 scale-90 sm:scale-100 md:scale-100 w-fit"
                 >
-                    <div className="flex flex-row items-center justify-center md:justify-between w-full mb-2 md:mb-4 px-2 gap-3 md:gap-0">
-                        <span className="text-[10px] font-mono tracking-[0.3em] opacity-40 group-hover:opacity-100 transition-opacity duration-500 text-center md:text-left whitespace-nowrap">
+                    <div className="flex flex-row items-center justify-center w-full mb-2 gap-3">
+                        <span className="text-xs font-mono tracking-[0.3em] opacity-40 group-hover:opacity-100 transition-opacity duration-500 text-center whitespace-nowrap">
                             01 — DIRECT CONNECTION
                         </span>
                         <div className="opacity-40 group-hover:opacity-100 transition-opacity duration-500">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" className="md:w-[18px] md:h-[18px]">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-[20px] h-[20px]">
                                 <path d="M7 17L17 7M17 7H7M17 7V17" stroke="currentColor" strokeWidth="2" strokeLinecap="square" />
                             </svg>
                         </div>
                     </div>
 
-                    <span className="block font-black tracking-tighter leading-none uppercase transition-colors duration-500 text-swiss-cream group-hover:text-swiss-red w-full" style={{ fontSize: 'clamp(2rem, 8vw, 4.5rem)' }}>
+                    <span className="block font-black tracking-tighter leading-none uppercase transition-colors duration-500 text-swiss-cream group-hover:text-swiss-red w-full" style={{ fontSize: 'clamp(2.5rem, 6vw, 4.5rem)' }}>
                         Email
                     </span>
                 </a>
+
+                {/* Separator */}
+                <div className="hidden md:block text-swiss-cream opacity-30 font-black text-5xl tracking-tighter transform skew-x-[-10deg] select-none">
+                    //
+                </div>
 
                 <a
                     href="https://www.linkedin.com/in/nicholas-myers-b87244246/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="group relative flex flex-col items-center text-center md:items-start md:text-left pt-6 border-t border-swiss-cream/20 hover:border-swiss-cream transition-all duration-500 scale-90 sm:scale-100 md:scale-100 w-fit mx-auto md:w-full md:mx-0"
+                    className="group relative flex flex-col items-center text-center transition-all duration-500 scale-90 sm:scale-100 md:scale-100 w-fit"
                 >
-                    <div className="flex flex-row items-center justify-center md:justify-between w-full mb-2 md:mb-4 px-2 gap-3 md:gap-0">
-                        <span className="text-[10px] font-mono tracking-[0.3em] opacity-40 group-hover:opacity-100 transition-opacity duration-500 text-center md:text-left whitespace-nowrap">
+                    <div className="flex flex-row items-center justify-center w-full mb-2 gap-3">
+                        <span className="text-xs font-mono tracking-[0.3em] opacity-40 group-hover:opacity-100 transition-opacity duration-500 text-center whitespace-nowrap">
                             02 — PROFESSIONAL NETWORK
                         </span>
                         <div className="opacity-40 group-hover:opacity-100 transition-opacity duration-500">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" className="md:w-[18px] md:h-[18px]">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-[20px] h-[20px]">
                                 <path d="M7 17L17 7M17 7H7M17 7V17" stroke="currentColor" strokeWidth="2" strokeLinecap="square" />
                             </svg>
                         </div>
                     </div>
 
-                    <span className="block font-black tracking-tighter leading-none uppercase transition-colors duration-500 text-swiss-cream group-hover:text-swiss-red w-full" style={{ fontSize: 'clamp(2rem, 8vw, 4.5rem)' }}>
+                    <span className="block font-black tracking-tighter leading-none uppercase transition-colors duration-500 text-swiss-cream group-hover:text-swiss-red w-full" style={{ fontSize: 'clamp(2.5rem, 6vw, 4.5rem)' }}>
                         LinkedIn
                     </span>
                 </a>
+
+                {/* Separator */}
+                <div className="hidden md:block text-swiss-cream opacity-30 font-black text-5xl tracking-tighter transform skew-x-[-10deg] select-none">
+                    //
+                </div>
 
                 <a
                     href="/Nicholas_Myers_Resume.pdf"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="group relative flex flex-col items-center text-center md:items-start md:text-left pt-6 border-t border-swiss-cream/20 hover:border-swiss-cream transition-all duration-500 scale-90 sm:scale-100 md:scale-100 w-fit mx-auto md:w-full md:mx-0"
+                    className="group relative flex flex-col items-center text-center transition-all duration-500 scale-90 sm:scale-100 md:scale-100 w-fit"
                 >
-                    <div className="flex flex-row items-center justify-center md:justify-between w-full mb-2 md:mb-4 px-2 gap-3 md:gap-0">
-                        <span className="text-[10px] font-mono tracking-[0.3em] opacity-40 group-hover:opacity-100 transition-opacity duration-500 text-center md:text-left whitespace-nowrap">
+                    <div className="flex flex-row items-center justify-center w-full mb-2 gap-3">
+                        <span className="text-xs font-mono tracking-[0.3em] opacity-40 group-hover:opacity-100 transition-opacity duration-500 text-center whitespace-nowrap">
                             03 — FULL CREDENTIALS
                         </span>
                         <div className="opacity-40 group-hover:opacity-100 transition-opacity duration-500">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" className="md:w-[18px] md:h-[18px]">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-[20px] h-[20px]">
                                 <path d="M7 17L17 7M17 7H7M17 7V17" stroke="currentColor" strokeWidth="2" strokeLinecap="square" />
                             </svg>
                         </div>
                     </div>
 
-                    <span className="block font-black tracking-tighter leading-none uppercase transition-colors duration-500 text-swiss-cream group-hover:text-swiss-red w-full" style={{ fontSize: 'clamp(2rem, 8vw, 4.5rem)' }}>
+                    <span className="block font-black tracking-tighter leading-none uppercase transition-colors duration-500 text-swiss-cream group-hover:text-swiss-red w-full" style={{ fontSize: 'clamp(2.5rem, 6vw, 4.5rem)' }}>
                         Resume
                     </span>
                 </a>

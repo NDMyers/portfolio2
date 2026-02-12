@@ -227,7 +227,7 @@ export default function SpotifyEmbed({
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-5%" }}
       transition={{ duration: 0.6, ease: "easeOut" }}
-      className="mx-auto mb-10 w-full max-w-2xl"
+      className="mx-auto mb-10 w-[90%] sm:w-full max-w-sm md:max-w-2xl"
     >
       {/* Geometric container with Swiss Style accents */}
       <div className="group relative">
