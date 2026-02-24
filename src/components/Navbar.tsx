@@ -3,15 +3,17 @@
 import { motion, useScroll, useMotionValueEvent, AnimatePresence } from "framer-motion";
 import { useState, useEffect } from "react";
 import Link from "next/link";
-import { useLenis } from "@/components/SmoothScroll";
-
 /**
  * Navbar component with a responsive navigation and a high-aesthetic mobile menu.
  * Adheres to Swiss International and Graphic Realism design principles.
  */
 export default function Navbar() {
     const { scrollY } = useScroll();
-    const { lenis, scrollTo } = useLenis();
+
+    const scrollTo = (target: string) => {
+        const el = document.querySelector(target);
+        if (el) el.scrollIntoView({ behavior: 'smooth' });
+    };
     const [isVisible, setIsVisible] = useState(true);
     const [isMenuOpen, setIsMenuOpen] = useState(false);
 
@@ -26,19 +28,12 @@ export default function Navbar() {
 
     // Lock scroll when menu is open
     useEffect(() => {
-        if (isMenuOpen) {
-            lenis?.stop();
-            document.body.style.overflow = "hidden";
-        } else {
-            lenis?.start();
-            document.body.style.overflow = "";
-        }
-    }, [isMenuOpen, lenis]);
+        document.body.style.overflow = isMenuOpen ? "hidden" : "";
+    }, [isMenuOpen]);
 
     const links = [
-        { name: "Home", href: "#home", number: "01" },
-        { name: "Work", href: "#work", number: "02" },
-        { name: "Contact", href: "#contact", number: "03" },
+        { name: "Work", href: "#work", number: "01" },
+        { name: "Contact", href: "#contact", number: "02" },
     ];
 
     const toggleMenu = () => setIsMenuOpen(!isMenuOpen);
@@ -103,7 +98,7 @@ export default function Navbar() {
                     className="z-101 mix-blend-difference text-swiss-black"
                 >
                     <span className="text-xl font-black tracking-tighter uppercase">
-                        G<span className="text-swiss-red">/</span>R
+                        N<span className="text-swiss-red">/</span>M
                     </span>
                 </Link>
 

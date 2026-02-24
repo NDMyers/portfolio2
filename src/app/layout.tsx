@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 import clsx from "clsx";
-import SmoothScroll from "@/components/SmoothScroll";
 import Navbar from "@/components/Navbar";
 
 const inter = Inter({
@@ -25,10 +24,8 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body className={clsx(inter.variable, "antialiased selection:bg-swiss-red selection:text-white")} suppressHydrationWarning>
-        <SmoothScroll>
-          <Navbar />
-          {children}
-        </SmoothScroll>
+        <Navbar />
+        {children}
       </body>
     </html>
   );
