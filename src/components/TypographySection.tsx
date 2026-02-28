@@ -31,7 +31,7 @@ export default function TypographySection() {
                 </motion.div>
             </div>
 
-            <div className="relative z-10 max-w-7xl mx-auto mt-24 md:mt-32 px-4 sm:px-6 flex flex-col md:flex-row items-center justify-center gap-12 md:gap-8">
+            <div className="relative z-10 max-w-7xl mx-auto mt-28 md:mt-36 px-4 sm:px-6 flex flex-col md:flex-row items-center justify-center gap-12">
                 <a
                     href="mailto:ndm81001@gmail.com"
                     target="_blank"

@@ -24,10 +24,10 @@ export default function Home() {
 
                 <TypographySection />
 
-                <footer id="contact" data-scroll-section className="relative text-swiss-cream py-12 md:py-16 px-4 text-center">
+                <footer id="contact" data-scroll-section className="relative text-swiss-cream pb-2 md:pb-8 px-4 text-center">
                     <div className="relative z-10">
                         <SpotifyEmbed />
-                        <p className="text-sm uppercase tracking-widest opacity-60">© 2026 Designed and developed by Nick Myers</p>
+                        <p className="text-xs md:text-sm uppercase tracking-widest opacity-60">© 2026 Designed and developed by Nick Myers</p>
                     </div>
                 </footer>
             </div>
